@@ -3,7 +3,7 @@
 <h1 align="center">Hi there, I'm Isaiah Clifford Opoku 👋</h1>
 
 <p align="center">
-I am a <strong>Software Engineer</strong>, <strong>Microsoft MVP</strong>, and <strong>Open Source Developer</strong>. I build production-ready libraries, developer tools, and APIs — things engineers actually reach for to get work done. When I'm not writing code, I'm writing articles, recording tutorials, and sharing everything I learn with the community.
+I am a <strong>Software Engineer</strong>, <strong>Microsoft MVP</strong>, and <strong>Open Source Developer</strong>. I build production-ready libraries, developer tools, and APIs  things engineers actually reach for to get work done. When I'm not writing code, I'm writing articles, recording tutorials, and sharing everything I learn with the community.
 </p>
 
 <p align="center">
@@ -31,6 +31,10 @@ I am a <strong>Software Engineer</strong>, <strong>Microsoft MVP</strong>, and <
   <a>
     <img src="https://komarev.com/ghpvc/?username=Clifftech123&color=0891b2&style=for-the-badge" />
   </a>
+</p>
+
+<p align="center">
+  📧 <strong>Want to connect with me? Reach out via email:</strong> <a href="mailto:opokuisaiahclifford123@gmail.com">opokuisaiahclifford123@gmail.com</a>
 </p>
 
 <p align="center">
