@@ -47,7 +47,7 @@ I am a <strong>Software Engineer</strong>, <strong>Microsoft MVP</strong>, and <
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=cs,dotnet,rust,ts,js,html,react,redux,tailwind,vite,nodejs,nestjs,bun,azure,firebase,postgres,mongodb,redis,rabbitmq,docker,grafana,prometheus,postman,vscode,visualstudio&perline=13" />
+    <img src="https://skillicons.dev/icons?i=cs,dotnet,go,ts,js,html,react,redux,tailwind,vite,nodejs,nestjs,bun,azure,firebase,postgres,mongodb,redis,rabbitmq,docker,grafana,prometheus,postman,vscode,visualstudio&perline=13" />
   </a>
 </p>
 
@@ -63,10 +63,6 @@ I am a <strong>Software Engineer</strong>, <strong>Microsoft MVP</strong>, and <
 - <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" width="18" height="18" align="center"> &nbsp;[Clifftech123/unio](https://github.com/Clifftech123/unio): One API, every format. Extract strongly-typed data from Excel, CSV, PDF, JSON, and XML. Auto-detects the format, streams large files via `IAsyncEnumerable<T>`, and ships a DI-ready interface. Zero external dependencies in the core package.
 - <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" width="18" height="18" align="center"> &nbsp;[Clifftech123/CountryData.Globalization](https://github.com/Clifftech123/CountryData.Globalization): A high-performance library with 250+ countries, regions, currencies, phone codes, and full culture/region integration. O(1) lookups, thread-safe, zero dependencies.
 - <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="18" height="18" align="center"> &nbsp;[Clifftech123/CountryData.js](https://github.com/Clifftech123/CountryData.js): A comprehensive offline Node.js package for global country data (names, phone codes, regions, flags, currency symbols). Supports both JavaScript and TypeScript. 14 stars, 7 forks.
-- <img src="https://img.shields.io/badge/Rust-%23000000?logo=rust&logoColor=white&style=flat-square" height="18" align="center"> &nbsp;[Clifftech123/recall](https://github.com/Clifftech123/recall): A cross-platform CLI that silently logs every terminal command into a local SQLite database. Full-text search, usage stats, JSON/CSV export, and shell hook installer. Everything stays on your machine, no cloud, no sync.
-- <img src="https://img.shields.io/badge/Rust-%23000000?logo=rust&logoColor=white&style=flat-square" height="18" align="center"> &nbsp;[Clifftech123/RustRest](https://github.com/Clifftech123/RustRest): A modern HTTP REST client for the terminal (`rr`). All HTTP methods, colorized JSON output, saved request collections, request history, app config, and an interactive TUI.
-- <img src="https://img.shields.io/badge/Rust-%23000000?logo=rust&logoColor=white&style=flat-square" height="18" align="center"> &nbsp;[Clifftech123/Glyph](https://github.com/Clifftech123/Glyph): A fast text analysis CLI. Word counts, reading time, character frequency, longest/shortest lines, top words, multi-file summary tables, and JSON export.
-- <img src="https://img.shields.io/badge/Rust-%23000000?logo=rust&logoColor=white&style=flat-square" height="18" align="center"> &nbsp;[Clifftech123/syspeek-rs](https://github.com/Clifftech123/syspeek-rs): A blazingly fast system monitoring tool. CPU, memory, disk, network, and top processes displayed with colorized progress bars. Cross-platform: Windows, Linux, macOS.
 
 <br/>
 
