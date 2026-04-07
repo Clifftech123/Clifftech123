@@ -43,14 +43,6 @@ I am a <strong>Software Engineer</strong>, <strong>Microsoft MVP</strong>, and <
   </a>
 </p>
 
-<h2 align="center">Technologies & Skills</h2>
-
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=cs,dotnet,go,rust,ts,js,html,react,redux,tailwind,vite,nodejs,nestjs,bun,azure,firebase,postgres,mongodb,redis,rabbitmq,docker,grafana,prometheus,postman,vscode,visualstudio&perline=13" />
-  </a>
-</p>
-
 <br/>
 
 <h2 align="center">Open Source Projects</h2>
