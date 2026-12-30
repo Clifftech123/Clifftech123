@@ -1,86 +1,84 @@
-<img src="./assets/header.png" alt="header" width="100%" />
-
-<h1 align="center">Hi there, I'm Isaiah Clifford Opoku 👋</h1>
+<img src="./assets/header.png" width="100%" alt="Isaiah Clifford Opoku: Software Engineer, Microsoft MVP and open source developer">
 
 <p align="center">
-I am a <strong>Software Engineer</strong>, <strong>Microsoft MVP</strong>, and <strong>Open Source Developer</strong>. I build production-ready libraries, developer tools, and APIs  things engineers actually reach for to get work done. When I'm not writing code, I'm writing articles, recording tutorials, and sharing everything I learn with the community.
+  <a href="https://www.clifftech.dev"><img alt="Blog" src="https://img.shields.io/badge/Blog-clifftech.dev-F58025?style=for-the-badge&logo=rss&logoColor=white"></a>
+  <a href="https://www.linkedin.com/in/isaiah-clifford-opoku"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+  <a href="https://youtube.com/@clifftech"><img alt="YouTube" src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white"></a>
+  <a href="https://www.x.com/Clifftech_Dev"><img alt="X" src="https://img.shields.io/badge/X-111827?style=for-the-badge&logo=x&logoColor=white"></a>
+  <a href="https://dev.to/clifftech123"><img alt="Dev.to" src="https://img.shields.io/badge/Dev.to-111827?style=for-the-badge&logo=devdotto&logoColor=white"></a>
+  <a href="https://www.freecodecamp.org/news/author/Clifftech/"><img alt="freeCodeCamp" src="https://img.shields.io/badge/freeCodeCamp-0A0A23?style=for-the-badge&logo=freecodecamp&logoColor=white"></a>
 </p>
 
-<p align="center">
-  <a href="https://www.clifftech.dev">
-    <img src="https://img.shields.io/static/v1?style=for-the-badge&message=Blog&color=%23F58025&logo=rss&logoColor=FFFFFF&label=" />
-  </a>
-  <a href="https://github.com/Clifftech123">
-    <img src="https://img.shields.io/badge/%20-GitHub-black?logo=GitHub&logoColor=white&style=for-the-badge" />
-  </a>
-  <a href="https://www.linkedin.com/in/isaiah-clifford-opoku">
-    <img src="https://img.shields.io/badge/%20-LinkedIn-%230A66C2?logo=linkedin&logoColor=white&style=for-the-badge" />
-  </a>
-  <a href="https://www.x.com/Clifftech_Dev">
-    <img src="https://img.shields.io/badge/%20-X%2FTwitter-black?logo=x&logoColor=white&style=for-the-badge" />
-  </a>
-  <a href="https://youtube.com/@clifftech">
-    <img src="https://img.shields.io/badge/%20-YouTube-%23FF0000?logo=youtube&logoColor=white&style=for-the-badge" />
-  </a>
-  <a href="https://dev.to/clifftech123">
-    <img src="https://img.shields.io/badge/%20-Dev.to-black?logo=devdotto&logoColor=white&style=for-the-badge" />
-  </a>
-  <a href="https://www.freecodecamp.org/news/author/Clifftech/">
-    <img src="https://img.shields.io/badge/%20-freeCodeCamp-%230A0A23?logo=freecodecamp&logoColor=white&style=for-the-badge" />
-  </a>
-  <a>
-    <img src="https://komarev.com/ghpvc/?username=Clifftech123&color=0891b2&style=for-the-badge" />
-  </a>
+## Hi, I'm Isaiah 👋
+
+<a href="https://mvp.microsoft.com/en-us/PublicProfile/5005271"><img align="right" width="220" src="./assets/mvp.jpg" alt="Microsoft Most Valuable Professional"></a>
+
+I'm a software engineer from Ghana, a **Microsoft MVP** in .NET and a member of the **.NET Foundation**. I build open source libraries that remove the repeated work from everyday .NET development, and I teach what I learn through videos and articles.
+
+- 📦 **30,000+ downloads** of my packages on NuGet
+- ☁️ I work mostly with **C#, .NET and Azure**
+- ✍️ I write and record tutorials for developers
+
+<br clear="right">
+
+## Featured projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/Clifftech123/Vifaa">Vifaa</a></h3>
+<p>A .NET toolkit for working with Azure: storage, messaging, data, secrets and real-time services. The new home of AzureStorage.Standard.</p>
+<p><img alt="Stars" src="https://img.shields.io/github/stars/Clifftech123/Vifaa?color=0E8CA8"></p>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/Clifftech123/AzureStorage.Standard">AzureStorage.Standard</a></h3>
+<p>Blobs, Queues, Tables and Files behind one simple API, with retries and consistent errors.</p>
+<p><a href="https://www.nuget.org/packages/AzureStorage.Standard.Core"><img alt="AzureStorage.Standard.Core downloads" src="https://img.shields.io/nuget/dt/AzureStorage.Standard.Core?label=downloads&color=154A8A"></a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/Clifftech123/unio">Unio</a></h3>
+<p>One API for Excel, CSV, PDF, JSON and XML. Detects the format and streams large files.</p>
+<p><a href="https://www.nuget.org/packages/Unio.Core"><img alt="Unio.Core downloads" src="https://img.shields.io/nuget/dt/Unio.Core?label=downloads&color=154A8A"></a> <img alt="Stars" src="https://img.shields.io/github/stars/Clifftech123/unio?color=0E8CA8"></p>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/Clifftech123/CountryData.Globalization">CountryData.Globalization</a></h3>
+<p>Countries, regions, currencies and phone codes for .NET, with fast lookups and no dependencies.</p>
+<p><a href="https://www.nuget.org/packages/CountryData.Globalization"><img alt="CountryData.Globalization downloads" src="https://img.shields.io/nuget/dt/CountryData.Globalization?label=downloads&color=154A8A"></a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/Clifftech123/CountryData.js">CountryData.js</a></h3>
+<p>Offline country data for Node.js, with TypeScript support.</p>
+<p><a href="https://www.npmjs.com/package/countrydata.js"><img alt="npm downloads" src="https://img.shields.io/npm/dy/countrydata.js?label=downloads&color=154A8A"></a> <img alt="Stars" src="https://img.shields.io/github/stars/Clifftech123/CountryData.js?color=0E8CA8"></p>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/Clifftech123/EfCoreKit">EfCoreKit</a></h3>
+<p>Extensions for Entity Framework Core that remove repeated code.</p>
+<p><a href="https://www.nuget.org/packages/EfCoreKit"><img alt="EfCoreKit downloads" src="https://img.shields.io/nuget/dt/EfCoreKit?label=downloads&color=154A8A"></a></p>
+</td>
+</tr>
+</table>
+
+## Tools I use
+
+<p>
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,azure,aws,ts,js,git,github,githubactions" alt="C#, .NET, Azure, AWS, TypeScript, JavaScript, Git, GitHub and GitHub Actions">
 </p>
 
-<p align="center">
-  📧 <strong>Want to connect with me? Reach out via email:</strong> <a href="mailto:opokuisaiahclifford123@gmail.com">opokuisaiahclifford123@gmail.com</a>
-</p>
+## Learn with me
+
+| Where | What you'll find |
+| --- | --- |
+| [YouTube · @CliffTech](https://youtube.com/@clifftech) | Video tutorials on .NET, Azure and building real software |
+| [freeCodeCamp](https://www.freecodecamp.org/news/author/Clifftech/) | In-depth .NET and cloud tutorials |
+| [Dev.to](https://dev.to/clifftech123) | Practical guides and how-tos |
+| [clifftech.dev](https://www.clifftech.dev/) | Longer articles and project breakdowns |
+
+## GitHub activity
 
 <p align="center">
-  <a href="https://mvp.microsoft.com/en-us/PublicProfile/5005271">
-    <img alt="Microsoft Most Valuable Professional (MVP)" width="240" height="90" src="./assets/mvp.jpg"/>
-  </a>
-</p>
-
-<br/>
-
-<h2 align="center">Open Source Projects</h2>
-
-<p align="center">
-  Open source is where I do some of my best work. Here are projects I've shipped that are live, used, and available for the community:
-</p>
-
-- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" width="18" height="18" align="center"> &nbsp;[Clifftech123/AzureStorage.Standard](https://github.com/Clifftech123/AzureStorage.Standard): A simplified library wrapping all four Azure Storage services (Blobs, Tables, Queues, Files) with built-in Polly retry policies and consistent error handling.
-- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" width="18" height="18" align="center"> &nbsp;[Clifftech123/unio](https://github.com/Clifftech123/unio): One API, every format. Extract strongly-typed data from Excel, CSV, PDF, JSON, and XML. Auto-detects the format, streams large files via `IAsyncEnumerable<T>`, and ships a DI-ready interface. Zero external dependencies in the core package.
-- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" width="18" height="18" align="center"> &nbsp;[Clifftech123/CountryData.Globalization](https://github.com/Clifftech123/CountryData.Globalization): A high-performance library with 250+ countries, regions, currencies, phone codes, and full culture/region integration. O(1) lookups, thread-safe, zero dependencies.
-- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="18" height="18" align="center"> &nbsp;[Clifftech123/CountryData.js](https://github.com/Clifftech123/CountryData.js): A comprehensive offline Node.js package for global country data (names, phone codes, regions, flags, currency symbols). Supports both JavaScript and TypeScript. 14 stars, 7 forks.
-
-<br/>
-
-<h2 align="center">Technical Writing & Content</h2>
-
-<p align="center">
-  I write and teach .NET, Azure, and software engineering across multiple platforms. Come check it out:
-</p>
-
-- <img src="https://cdn.simpleicons.org/youtube/FF0000" width="18" height="18" align="center"> &nbsp;[YouTube — @CliffTech](https://youtube.com/@clifftech): video tutorials on .NET, Azure, and building real-world software
-- <img src="https://cdn.simpleicons.org/freecodecamp/0A0A23" width="18" height="18" align="center"> &nbsp;[freeCodeCamp](https://www.freecodecamp.org/news/author/Clifftech/): in-depth .NET and cloud tutorials read by thousands of developers
-- <img src="https://cdn.simpleicons.org/devdotto/000000" width="18" height="18" align="center"> &nbsp;[Dev.to](https://dev.to/clifftech123): practical guides and engineering how-tos
-- <img src="https://cdn.simpleicons.org/rss/F58025" width="18" height="18" align="center"> &nbsp;[clifftech.dev](https://www.clifftech.dev/): longer-form posts, project breakdowns, and deep-dives
-
-<br/>
-
-<h2 align="center">Activities</h2>
-
-<p align="center">
-  <a href="http://www.github.com/Clifftech123">
-    <img src="https://github-readme-stats.vercel.app/api?username=Clifftech123&show_icons=true&hide=&count_private=true&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=0f172a&hide_border=true&show_icons=true" alt="Clifftech123's GitHub stats" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="http://www.github.com/Clifftech123">
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=Clifftech123&stroke=ffffff&background=0f172a&ring=0891b2&fire=0891b2&currStreakNum=ffffff&currStreakLabel=0891b2&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true" />
-  </a>
+  <img src="https://streak-stats.demolab.com/?user=Clifftech123&hide_border=true&background=1E1B5E&stroke=FFFFFF&ring=FBBF24&fire=FBBF24&currStreakNum=FFFFFF&currStreakLabel=A5F3FC&sideNums=FFFFFF&sideLabels=A5F3FC&dates=CBD5E1" alt="Contribution streak">
 </p>
