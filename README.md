@@ -14,17 +14,18 @@
 <h2 align="center">About me</h2>
 
 <p align="center">
-  <strong>Software Engineer</strong> &nbsp;·&nbsp; <strong>Microsoft .NET MVP</strong> &nbsp;·&nbsp; <strong>Open Source and Community Advocate</strong>
+  <strong>Software Engineer</strong> &nbsp;·&nbsp; <a href="https://mvp.microsoft.com/en-us/PublicProfile/5005271"><strong>Microsoft .NET MVP</strong></a> &nbsp;·&nbsp; <strong>Open Source and Community Advocate</strong>
 </p>
 
 <p align="center">
-  I create open source packages used by thousands of .NET developers, from Azure toolkits to data libraries.<br>
-  I champion open source and the developer community, and I teach through tutorials and articles<br>
-  so that more developers can build with confidence.
+  Hi, I'm Isaiah, a software engineer who designs and builds reliable, scalable software:<br>
+  backend systems, APIs, cloud platforms and the developer tools teams depend on in production.
 </p>
 
 <p align="center">
-  <a href="https://mvp.microsoft.com/en-us/PublicProfile/5005271"><img alt="Microsoft Most Valuable Professional" width="220" src="./assets/mvp.jpg"></a>
+  Beyond my day-to-day work, I'm a Microsoft MVP and an advocate for open source and the developer community.<br>
+  I publish open source libraries, write in-depth technical articles and teach on YouTube,<br>
+  helping engineers around the world grow their skills.
 </p>
 
 <h2 align="center">Open source</h2>
